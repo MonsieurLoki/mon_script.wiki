@@ -90,3 +90,35 @@
 - **Atteignable :** Géré à l’aide de blocs `try/except` et de levées d’exceptions (`raise`).
 - **Pertinent :** Améliore l’expérience utilisateur et la fiabilité du programme.
 - **Temporellement défini :** Les erreurs sont signalées dès qu’elles surviennent.
+
+## Utilisation des outils dans le projet
+
+Pour ce projet, j’ai utilisé **ChatGPT (version 4)** et **Claude (version 3.5)**. Voici un résumé de leur contribution :
+
+### ChatGPT
+ChatGPT a été essentiel pour :
+- Structurer le projet.
+- Définir les fonctionnalités.
+- Concevoir l’architecture.
+- Résoudre des problèmes techniques précis.
+
+#### Exemples d’utilisations :
+- Compréhension et mise en œuvre de tests unitaires avec `unittest`.
+
+Cependant ChatGPT a parfois proposé des solutions disproportionnées ou inutilement longues, comme une implémentation de plus de 100 lignes pour manipuler des données CSV, alors qu'une version plus concise de 20 lignes était suffisante.
+---
+
+### Claude
+Claude s’est démarqué par sa capacité à :
+- Rédiger des tests unitaires fiables, fonctionnant sans nécessiter de corrections.
+
+En comparaison, il s’est montré plus efficace que ChatGPT sur cet aspect.
+
+---
+
+### Conclusion
+Ces outils ont permis de :
+- Gagner du temps.
+- Améliorer certaines parties du projet.
+
+Cependant ils ont aussi leurs **limites**. Une combinaison avec des recherches manuelles reste indispensable pour obtenir un résultat optimal.
