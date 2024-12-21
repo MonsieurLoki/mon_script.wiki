@@ -106,7 +106,6 @@ ChatGPT a été essentiel pour :
 - Compréhension et mise en œuvre de tests unitaires avec `unittest`.
 
 Cependant ChatGPT a parfois proposé des solutions disproportionnées ou inutilement longues, comme une implémentation de plus de 100 lignes pour manipuler des données CSV, alors qu'une version plus concise de 20 lignes était suffisante.
----
 
 ### Claude
 Claude s’est démarqué par sa capacité à :
