@@ -120,4 +120,4 @@ Ces outils ont permis de :
 - Gagner du temps.
 - Améliorer certaines parties du projet.
 
-Cependant ils ont aussi leurs **limites**. Une combinaison avec des recherches manuelles reste indispensable pour obtenir un résultat optimal.
+Cependant ils ont aussi leurs **limites**. Combiner cela avec des recherches manuelles reste indispensable pour obtenir un bon résultat.
